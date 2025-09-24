@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio | Mobile App Developer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="#home">
+        <span class="brand-circle" aria-hidden="true"></span>
+        <span class="brand-text">
+          Adarsh Srivastava
+          <p style="font-size: 12px;">Software Engineer</p>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO / HOME -->
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-inner reveal">
+        <div class="hero-circle" aria-hidden="true"></div>
+        <h1 class="hero-title">Mobile App<br /><span>Developer</span></h1>
+        <h2 class="hero-sub">Flutter & React Native Expert</h2>
+        <p class="lead">
+          Crafting beautiful, performant mobile applications with modern technologies.
+          Specialized in cross-platform development with Flutter and React Native.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View My Work</a>
+          <a class="btn btn-secondary" href="#contact">Get In Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section skills-section">
+      <div class="container reveal">
+        <h2 class="section-title">Technical Skills</h2>
+        <p class="section-sub">
+          Comprehensive expertise in modern mobile development technologies and frameworks
+        </p>
+
+        <div class="skills-grid">
+          <article class="skills-card">
+            <h3>Mobile Development</h3>
+            <div class="tags">
+              <span class="tag">Flutter</span>
+              <span class="tag">Dart</span>
+              <span class="tag">React Native</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">iOS Development</span>
+              <span class="tag">Android Development</span>
+              <span class="tag">Cross-platform</span>
+            </div>
+          </article>
+
+          <article class="skills-card">
+            <h3>Tools & Technologies</h3>
+            <div class="tags">
+              <span class="tag">React</span>
+              <span class="tag">Vue.js</span>
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">Tailwind CSS</span>
+              <span class="tag">Material Design</span>
+              <span class="tag">Responsive Design</span>
+              <span class="tag">PWA</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section projects-section">
+      <div class="container reveal">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-sub">Selected featured work & case studies</p>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-badge">App</div>
+            <h4>Project One</h4>
+            <p>Cross-platform app built with Flutter — performant UI, offline support.</p>
+          </article>
+
+          <article class="project-card">
+            <div class="project-badge">App</div>
+            <h4>Project Two</h4>
+            <p>React Native app with native modules integration and CI/CD pipeline.</p>
+          </article>
+
+          <article class="project-card">
+            <div class="project-badge">PWA</div>
+            <h4>Project Three</h4>
+            <p>Progressive Web App with responsive UI and service worker caching.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about-section">
+      <div class="container reveal">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-sub">Passionate about building delightful mobile experiences</p>
+
+        <div class="about-row">
+          <div class="about-text">
+            <p>
+              I build cross-platform mobile applications focusing on beautiful UI,
+              maintainable architecture and fast performance. I enjoy collaborating with
+              designers and product teams to deliver apps that users love.
+            </p>
+            <ul>
+              <li>5+ years of mobile development experience</li>
+              <li>Strong knowledge of Flutter, Dart, React Native, and native bridges</li>
+              <li>Experience with CI/CD, testing and app-store deployments</li>
+            </ul>
+          </div>
+          <div class="about-card">
+            <div class="avatar" aria-hidden="true"></div>
+            <div class="card-body">
+              <h4>Let's build your next app</h4>
+              <p>Open for freelance & contract work.</p>
+              <a class="btn btn-primary" href="#contact">Hire Me</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+      <div class="container reveal">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-sub">Let's build something amazing together!</p>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <input type="text" name="name" placeholder="Your name" required />
+            <input type="email" name="email" placeholder="Email address" required />
+          </div>
+          <textarea name="message" placeholder="Message" rows="6" required></textarea>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Send Message</button>
+            <div id="formMsg" class="form-msg" aria-live="polite"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
